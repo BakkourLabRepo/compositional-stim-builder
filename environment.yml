@@ -1,0 +1,10 @@
+name: stim_constructor
+channels:
+  - defaults
+  - conda-forge
+  - anaconda
+dependencies:
+  - python=3.7.11
+  - numpy
+  - opencv
+  - imageio
