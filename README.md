@@ -1,10 +1,9 @@
 # compositional-stim-builder
 
 Experiments on compositional learning and generalisation in cognitive science
-and psychology often need stimuli built from interchangeable parts, covering
-every combination. This package takes a folder of part images and a short
-description of how the parts connect, and then builds every connected
-combination.
+and psychology often need stimuli built from interchangeable parts that can be 
+combined in numerous ways. This package takes a folder of part images and a short
+description of how the parts connect, and then builds every combination.
 
 <p align="center">
   <img src="examples/preview.gif" width="300" alt="Randomly sampled robot stimuli">
