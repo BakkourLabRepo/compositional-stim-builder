@@ -1,7 +1,7 @@
 import numpy as np
 
 # Path directory where images are loaded from and saved to
-IMG_PATH = '/Users/euanprentis/Documents/feat_predict/stim'
+IMG_PATH = 'stim'
 
 # save images (useful to turn off for debugging)
 SAVE = True
