@@ -6,23 +6,23 @@ Experiments on compositional learning and generalisation in cognitive science
 and psychology often need stimuli built from interchangeable parts, covering
 every combination. This package takes a folder of part images and a short
 description of how the parts connect, and then builds every connected
-combination. 
+combination.
 
 <p align="center">
-  <img src="docs/preview.gif" width="300" alt="Randomly sampled robot stimuli">
+  <img src="examples/preview.gif" width="300" alt="Randomly sampled robot stimuli">
 </p>
 
 The repository includes 36 robot part images (6 categories, 6 images each):
 
 <p align="center">
-  <img src="docs/parts.png" width="560" alt="The 36 robot part images, one row per category">
+  <img src="examples/parts.png" width="560" alt="The 36 robot part images, one row per category">
 </p>
 
 From these, the default settings build all 14,466 connected robots with 1 to 5
 parts:
 
 <p align="center">
-  <img src="docs/example.png" alt="Example stimuli with 1 to 5 parts and their file names">
+  <img src="examples/examples.png" alt="Example stimuli with 1 to 5 parts and their file names">
 </p>
 
 ## Setup
@@ -92,7 +92,7 @@ top/left, 1 = bottom/right). The point is the first non-background pixel
 moving in from that side.
 
 <p align="center">
-  <img src="docs/joints.png" width="720" alt="A head's bottom joint snapping to the top point of a body">
+  <img src="examples/joints.png" width="720" alt="A head's bottom joint snapping to the top point of a body">
 </p>
 
 - List parents before children. Earlier parts are drawn in front.
