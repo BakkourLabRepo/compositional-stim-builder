@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compositional-stim-builder"
+dynamic = ["version"]
+description = "Build compositional stimuli from every combination of part images"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Euan Prentis" }]
+requires-python = ">=3.10"
+keywords = ["stimuli", "psychology", "cognitive-science", "experiments", "images"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "numpy>=1.23",
+    "pillow>=9.1",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Repository = "https://github.com/BakkourLabRepo/compositional-stim-builder"
+Issues = "https://github.com/BakkourLabRepo/compositional-stim-builder/issues"
+
+[tool.setuptools.dynamic]
+version = { attr = "compositional_stim_builder.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
