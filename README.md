@@ -1,7 +1,5 @@
 # compositional-stim-builder
 
-[![tests](https://github.com/BakkourLabRepo/compositional-stim-builder/actions/workflows/tests.yml/badge.svg)](https://github.com/BakkourLabRepo/compositional-stim-builder/actions/workflows/tests.yml)
-
 Experiments on compositional learning and generalisation in cognitive science
 and psychology often need stimuli built from interchangeable parts, covering
 every combination. This package takes a folder of part images and a short
