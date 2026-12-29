@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "compositional-stim-builder"
+abstract: "Build compositional stimuli by attaching part images to each other at joint points, for every connected combination of parts."
+type: software
+authors:
+  - given-names: Euan
+    family-names: Prentis
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/BakkourLabRepo/compositional-stim-builder"
+keywords:
+  - stimuli
+  - cognitive science
+  - psychology
+  - compositionality
